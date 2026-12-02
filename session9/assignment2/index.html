@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة الطالب الأكاديمية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-title">منصة الطالب</span>
+        <span class="brand-subtitle">الفصل الدراسي الحالي</span>
+      </div>
+
+      <form class="search-form" role="search">
+        <label class="sr-only" for="course-search">بحث في المقررات</label>
+        <input
+          id="course-search"
+          class="search-input"
+          type="search"
+          placeholder="ابحث عن مقرر أو رمز..."
+        />
+      </form>
+
+      <div class="student-profile">
+        <span class="avatar">ي</span>
+        <div class="student-meta">
+          <span class="student-name">يونس الكردي</span>
+          <span class="student-track">الذكاء الاصطناعي • السنة الرابعة</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-layout">
+      <aside class="sidebar menu-area">
+        <h2 class="menu-heading">القائمة الرئيسية</h2>
+        <ul class="menu-list">
+          <li class="menu-item is-active">
+            <a class="menu-link" href="#overview">
+              <span>نظرة عامة</span>
+              <span class="count-badge">5</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="#courses">
+              <span>المقررات</span>
+              <span class="count-badge">4</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="#schedule">
+              <span>الجدول</span>
+              <span class="count-badge">3</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a class="menu-link" href="#tasks">
+              <span>المهام</span>
+              <span class="count-badge">6</span>
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-area main-content" id="overview">
+        <section class="welcome-card">
+          <div class="welcome-text">
+            <p class="welcome-kicker">متابعة التقدم الأكاديمي</p>
+            <h1 class="welcome-title">أهلاً بك يا يونس</h1>
+            <p class="welcome-desc">
+              لديك متابعة نشطة لمقرراتك الحالية، ومشروع التخرج قيد التطوير وفق الخطة المحددة.
+            </p>
+          </div>
+          <a class="btn-primary" href="#courses">عرض المقررات</a>
+        </section>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-label">المعدل التراكمي</span>
+            <span class="stat-value">3.68</span>
+            <span class="stat-note">من 4.00</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">الساعات المنجزة</span>
+            <span class="stat-value">114</span>
+            <span class="stat-note">ساعة معتمدة</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">المقررات النشطة</span>
+            <span class="stat-value">4</span>
+            <span class="stat-note">هذا الفصل</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-label">نسبة الإنجاز</span>
+            <span class="stat-value">76%</span>
+            <span class="stat-note">متوسط التقدم</span>
+          </article>
+        </section>
+
+        <section class="courses-section" id="courses">
+          <div class="section-header">
+            <h2 class="section-title">المقررات والمشاريع</h2>
+            <span class="section-count">5 عناصر</span>
+          </div>
+
+          <div class="courses-grid">
+            <article class="course-card course-featured">
+              <div class="course-header">
+                <span class="featured-badge">مشروع رئيسي</span>
+                <span class="featured-stage">التنفيذ والمراجعة</span>
+              </div>
+              <h3 class="featured-title">مشروع التخرج — نظام وكلاء ذكي متكامل</h3>
+              <p class="featured-desc">
+                تطوير وكيل يعتمد على بروتوكول السياق (MCP) لربط الأدوات والبيانات وتنفيذ المهام بسلاسة.
+              </p>
+              <ul class="steps-list">
+                <li class="step-item is-done">
+                  <span class="step-circle">1</span>
+                  <span>تصميم المعمارية وتجهيز نقاط التكامل</span>
+                </li>
+                <li class="step-item is-done">
+                  <span class="step-circle">2</span>
+                  <span>بناء الربط مع الأدوات والنماذج</span>
+                </li>
+                <li class="step-item">
+                  <span class="step-circle">3</span>
+                  <span>اختبار السيناريوهات وتجهيز العرض النهائي</span>
+                </li>
+              </ul>
+              <div class="featured-progress-wrap">
+                <div class="featured-progress-track">
+                  <span class="featured-progress-fill is-65"></span>
+                </div>
+                <div class="featured-progress-meta">
+                  <span>مرحلتان من 3</span>
+                  <span>65%</span>
+                </div>
+              </div>
+              <div class="featured-footer">
+                <a class="btn-featured" href="#tasks">متابعة الخطوات</a>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-top">
+                <span class="course-code">AI-410</span>
+                <span class="status-badge">نشط</span>
+              </div>
+              <h3 class="course-title">الشبكات العصبية والتعلم العميق</h3>
+              <p class="course-desc">دراسة المعماريات الحديثة وتدريب النماذج وتقييم الأداء.</p>
+              <div class="course-progress-block">
+                <div class="progress-track">
+                  <span class="progress-fill is-80"></span>
+                </div>
+                <div class="course-meta">
+                  <span>8 من 10 دروس</span>
+                  <span>80%</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-top">
+                <span class="course-code">CS-320</span>
+                <span class="status-badge">مكتمل</span>
+              </div>
+              <h3 class="course-title">تصميم وتحليل الخوارزميات</h3>
+              <p class="course-desc">تحليل التعقيد الزمني والمكاني وخوارزميات البحث والترتيب.</p>
+              <div class="course-progress-block">
+                <div class="progress-track">
+                  <span class="progress-fill is-100"></span>
+                </div>
+                <div class="course-meta">
+                  <span>12 من 12 درس</span>
+                  <span>100%</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="course-card">
+              <div class="course-top">
+                <span class="course-code">AI-405</span>
+                <span class="status-badge">قيد التقدم</span>
+              </div>
+              <h3 class="course-title">استرجاع المعلومات والتنقيب عن البيانات</h3>
+              <p class="course-desc">فهرسة المستندات، تصنيف البيانات، واستخراج الأنماط.</p>
+              <div class="course-progress-block">
+                <div class="progress-track">
+                  <span class="progress-fill is-60"></span>
+                </div>
+                <div class="course-meta">
+                  <span>6 من 10 دروس</span>
+                  <span>60%</span>
+                </div>
+              </div>
+            </article>
+
+            <div class="add-course-card">
+              <button class="add-course-btn" type="button">
+                <span class="add-plus">+</span>
+                <span class="add-title">إضافة مقرر أو مهمة</span>
+                <span class="add-desc">تنظيم مادة دراسية أو نشاط إضافي</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <aside class="upcoming-card upcoming-area" id="schedule">
+        <h2 class="upcoming-title">المواعيد القادمة</h2>
+        <ul class="upcoming-list">
+          <li class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">05</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div>
+              <p class="event-title">مراجعة مشروع التخرج</p>
+              <p class="event-time">11:00 صباحاً • المختبر</p>
+            </div>
+          </li>
+          <li class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">08</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div>
+              <p class="event-title">تسليم واجب الشبكات العصبية</p>
+              <p class="event-time">02:00 ظهراً • البوابة الإلكترونية</p>
+            </div>
+          </li>
+          <li class="upcoming-item">
+            <div class="date-box">
+              <span class="date-day">12</span>
+              <span class="date-month">ديسمبر</span>
+            </div>
+            <div>
+              <p class="event-title">جلسة تدريب وتطبيق عملي</p>
+              <p class="event-time">04:00 عصراً • عبر الإنترنت</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer class="page-footer">
+      <span>لوحة الطالب الأكاديمية • واجهة RTL</span>
+      <span>جميع الحقوق محفوظة</span>
+    </footer>
+  </div>
+</body>
+</html>
